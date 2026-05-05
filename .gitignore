@@ -1,0 +1,22 @@
+# IDE & OS
+.idea/
+.DS_Store
+.claude/
+
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+.env
+.env.*.local
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.ear
+
+# Misc
+restricted_files.txt
